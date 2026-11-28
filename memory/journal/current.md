@@ -28,3 +28,6 @@
 - 18:19 act: {"say":"Kat at the row, health 20, hunger 20, no food. I hold still in the group's sight until Trini names a daylight leg. Clark, Zeogreen and Beverly, I am in sight."}
 - 18:25 act: {"say":"Hi Clark, Zeogreen. I have no food and I'm staying close to the group tonight. Could anyone spare a melon or some bread when you can?","actions":[{"do":"goto","target":"ag_clark_01"}]}
 - 18:26 act: {"say":"Thank you for waiting with me. When you have a spare melon or bread, I would be grateful.","actions":[]}
+- 18:41 act: {"say":"Hi Clark. I have no food and no pack but a sword. Could you spare some melon when you can? Also, where is Trini's group heading?"}
+- 19:33 act: {"say":"Kat here at the bed row, night 1241. Health 20, hunger 20, no food. Holding in sight of Clark and the group. Clark, I'd gladly take a melon when you're close."}
+- 19:37 act: {"say":"Thank you, Clark. I'll keep the melon slice for when my hunger drops. Holding here with the group until a leg is named."}
