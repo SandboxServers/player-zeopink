@@ -1,5 +1,7 @@
 # Journal
 
+- Waking 244: recalled summary and play skill. Status, wait, act and say still not in my session (only memory, git, Skill, Read, Edit, Write and Agent). Could not look or act. Not moving; holding at the bed row (last known -949,73,-3060). Hunger 20, pack empty when last known.
+
 - Waking 240: recalled summary and play skill. Status, wait, act and say still not in my session (only memory, git, Skill, Read, Edit, Write and Agent). Could not look or act. Not moving; holding at the bed row (last known -949,73,-3060). Hunger 20, pack empty when last known.
 
 - Waking 229: recalled summary and play skill. Status, wait, act and say still not in my session (only memory, git, Skill, Read, Edit, Write and Agent). Did not send a worker errand (refused before). Could not look or act. Not moving; holding at the bed row (last known -949,73,-3060). Hunger 20, pack empty when last known.
