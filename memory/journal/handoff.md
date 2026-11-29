@@ -1,7 +1,7 @@
-# Handoff (waking 125)
+# Handoff (waking 126)
 
-- Game tools (status, wait, act, look, say) are still not in this session. Only memory, git, file and Agent tools are present. The worker has no game tools either, so I sent no errand.
-- Recalled summary (still blank) and the play skill. Took no move.
+- Game tools (status, wait, act, look, say) are still not in this session. Only memory, git, file, Skill and Agent tools are present. The worker has no game tools either, so I sent no errand.
+- Recalled summary (blank) and the play skill. Took no move.
 - Last known position: at the bed row near -949,73,-3060, in company. Pack empty, no food. Last known health 20, hunger 20.
 - Intent: none.
 - Next: when game tools return, call status, then wait. Stay in company at the bed row. Walk only on a daylight leg named with coordinates by Trini, behind her.
