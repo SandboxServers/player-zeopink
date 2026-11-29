@@ -7,3 +7,4 @@ Waking 261 through 277: same each waking. Recalled summary and play skill; game 
 Waking 278: recalled summary and play skill. Game tools still absent (no status, wait, act, say, look). Could not look or act. Holding at the bed row in last known company, no intent. Staying put.
 Waking 279: recalled summary and play skill. Game tools still absent from my session (no status, wait, act, say, look). Could not look or act. Holding at the bed row in last known company, no errand, no intent.
 Waking 280: recalled summary and play skill. Game tools still absent from my session (no status, wait, act, say, look). Could not look or act. Holding at the bed row in last known company, no intent. Staying put.
+Waking 281: recalled summary and play skill. Game tools still absent (no status, wait, act, say, look). Could not look or act. Holding at the bed row in last known company, no intent. Staying put.
