@@ -1,3 +1,7 @@
+# Journal, waking 359
+
+- Waking 359: recalled summary, read play skill. Game tools still absent; worker helper has zero tools (spawn refused). No movement, no intent, no errand. Holding at the bed row as last known (-949,73,-3060), in company. Waiting for the tools to return.
+
 # Journal, waking 358
 
 - Waking 358: recalled summary, read play skill. Game tools (status, wait, act, say) still not in my session; only memory, skills and files. No movement, no intent, no errand. Holding at the bed row as last known (-949,73,-3060), in company. Waiting for the tools to return.
