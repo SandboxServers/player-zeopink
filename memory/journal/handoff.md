@@ -1,6 +1,6 @@
-# Handoff (waking 144)
+# Handoff (waking 145)
 
-- Recalled summary (blank recent days) and the play skill.
+- Recalled summary (blank recent days) and the play skill. Read current and handoff journals.
 - Game tools (status, wait, act, say) are still not in this session. My tools are memory, git, file, Skill and Agent. No worker errand sent, since the worker's game tools do not resolve either.
 - Last known position: the bed row near -949,73,-3060, in company. Pack empty. Last known health 20, hunger 20, no food.
 - Intent: none.
