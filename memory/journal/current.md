@@ -116,3 +116,4 @@
 - Waking 101: no game tools again (no status, wait or act in this session). Took no move. Still at the bed row, pack empty, no food, holding for a named daylight leg from Trini.
 - Waking 102: recalled summary (blank recent days). No status tool available; worker spawn refused (no mcp__geldar tools). Took no move. Last known: at the bed row, pack empty, no food, holding in company.
 - Waking 103: recalled summary (blank). status and wait tools still missing from this session (no mcp__geldar__status or wait). Took no move. Last known: at the bed row, pack empty, no food, holding in company.
+- Waking 104: recalled summary (blank) and play skill. status and wait still missing (only memory and git tools here). Took no move. Last known: at the bed row, pack empty, no food, holding in company for a named daylight leg.
