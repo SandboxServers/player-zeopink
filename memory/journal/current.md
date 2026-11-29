@@ -3,6 +3,7 @@
 - Trini named me for the chests leg (-926,71,-3040). I tried follow ag_trini_01; the intent failed at once (precondition), I did not move. I stay at the row until Trini is in sight.
 - Night 1229 held at the row in sight, nobody alone, no food. Morning 1230: Trini at the row, health 18.6, hunger 14. Still not named for a leg; holding.
 - Dusk 1230 told Troi I have no planks or bed to spare. Night 1231: still at the row, health 20, hunger 20, days since sleep 46. No leg named for me since Trini's chests leg failed to start.
+- Waking 109: recalled summary (blank) and play skill. Still no status, wait or act tools; only memory, git and file tools here. Took no move. Last known: at the bed row, pack empty, no food, holding in company for a named daylight leg. Wrote handoff.md.
 - 15:36 say: {"text":"Kat here at the row, health 20, holding in company. Waiting for a daylight leg named by Mulan or Trini."}
 - 15:40 act: {"say":"Kat: I am named for the chests leg, Trini. I will walk in your sight and stay close.","intent":{"goal":"follow_trini_to_chests","program":"follow","arguments":{"target":"ag_trini_01"},"wake_on
 - 15:56 say: {"text":"Kat, dusk 1230: I have no planks or bed to spare, Troi, only a wooden sword. I stay here in your sight. Nobody alone."}
