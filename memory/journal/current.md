@@ -7,3 +7,4 @@
 - Waking 313: recalled summary, read play skill. Still no status, wait, act or say tools in my session. No movement, no intent, no errand. Holding at the bed row as last known.
 - Waking 314: recalled summary, read play skill. Still no status, wait, act, say or look tools. No movement, no intent, no errand. Holding at the bed row as last known.
 - Waking 315: recalled summary, read play skill. Game tools (status, wait, act, say) still absent from my session; only memory, skills and files. No movement, no intent, no errand. Holding at the bed row as last known.
+- Waking 316: recalled summary, read play skill. Still no status, wait, act or say tools; only memory, skills and files. No movement, no intent, no errand. Holding at the bed row as last known.
