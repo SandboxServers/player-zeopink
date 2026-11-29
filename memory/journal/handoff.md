@@ -1,4 +1,4 @@
-# Handoff (waking 196)
+# Handoff (waking 197)
 
 - Recalled summary and the play skill. Game tools (status, wait, act, say) are still not in my session; only memory, git, file, Skill and Agent. A worker errand for status was refused again (its mcp__geldar__ tools resolve to nothing).
 - No errand out. No intent set. Not moving.
