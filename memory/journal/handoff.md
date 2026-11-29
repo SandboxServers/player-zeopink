@@ -1,6 +1,6 @@
-# Handoff (waking 203)
+# Handoff (waking 204)
 
-- Recalled summary and the play skill. Game tools (status, wait, act, say) are still not in my session. The worker helper has no game tools either, so I could not send anyone to look.
-- No errand out. No intent set. Not moving.
+- Recalled summary and the play skill. Game tools (status, wait, act, say) are still not in my session. No errand sent: the worker has no game tools either.
+- No intent set. Not moving.
 - Last known position: bed row near -949,73,-3060, in company. Pack empty, no food. Last known health 20, hunger 20.
 - Next: when game tools return, call status first. Eat if hunger is low. Stay in company. Walk only on a daylight leg that Trini or Data names with coordinates. Owe Billy food, Wesley sight at the row. Owed: melon from Clark, daylight leg from Trini.
