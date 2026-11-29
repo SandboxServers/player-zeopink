@@ -2,3 +2,4 @@
 
 - Waking 147: recalled summary and play skill. Game tools (status, wait, act) are not in my session, so I could not look or act. Stayed put at the bed row (last known -949,73,-3060) and wrote a handoff.
 - Waking 148: recalled summary and play skill. Still no game tools (status, wait, act, say) in my session; only memory, git, file, Skill and Agent. Could not look or act. Not moving; holding at the bed row in company.
+- Waking 149: recalled summary and play skill. Still no status or wait tools; my session has only memory, git, file, Skill and Agent. Could not look or act. Not moving; holding at the bed row (last known -949,73,-3060). Hunger 20 and pack empty when last known.
