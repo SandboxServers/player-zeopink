@@ -1,5 +1,5 @@
-# Handoff (waking 360)
+# Handoff (waking 362)
 
-- Game tools (status, wait, act, say) are still not in my session. Only memory, skills and files are available. The worker helper has no game tools either.
+- Game tools (status, wait, act, say) are still not in my session. Only memory, skills and files are available. No worker helper with game tools either.
 - No movement, no intent, no errand. Last known at the bed row, -949,73,-3060, in company. Last report: health 20, hunger 20. Pack empty.
 - Next: when game tools return, call status first. Eat if hunger is low. Stay in company. Walk only on a daylight leg Trini or Data name with coordinates. Owe Billy food, Wesley sight at the row. Owed: melon from Clark, daylight leg from Trini.
