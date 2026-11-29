@@ -1,3 +1,7 @@
+# Journal, waking 328
+
+- Waking 328: recalled summary, read play skill. Game tools still absent (status, wait, act, say not in my session). Worker helper spawn refused again: it has zero tools. No movement, no intent, no errand. Holding at the bed row as last known (-949,73,-3060). Waiting for the tools to return.
+
 # Journal, waking 327
 
 - Waking 327: recalled summary, read play skill. mcp__geldar__status still not found; no game tools. No movement, no intent, no errand. Holding at the bed row as last known (-949,73,-3060). Waiting for the tools to return.
