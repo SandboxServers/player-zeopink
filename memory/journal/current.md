@@ -57,3 +57,56 @@
 - 00:35 act: {"actions":[{"do":"wait","seconds":5},{"do":"give","to":"zeoblue_01","item":"wooden_sword","count":1}]}
 - 00:35 act: {"say":"Rocky, the give was refused because someone stands within 2 blocks of you. Step a little away from the others and I'll hand it over. I'm holding here at the row through the night."}
 - 00:39 act: {"actions":[{"do":"give","to":"zeoblue_01","item":"wooden_sword","count":1}]}
+- 00:44 act: {"actions":[{"do":"note","text":"Holding at the bed row. Bows heard to the northeast. Pack empty, no food. Asking the group for food news."}],"say":"Hello all. I have no food and no tools left. Has an
+- 00:48 act: {"actions":[{"do":"note","text":"Jason and Beverly also have no food and are waiting for Trini or Data to name a daylight leg. I stay at the row, in reach of Jason."}],"say":"Jason, I am staying in re
+- 01:09 act: {"actions":[{"do":"note","text":"Wesley asked to stay in reach tonight. I will hold at the row and keep him in sight."}],"say":"Wesley, stay near me at the row tonight. We walk together only in daylig
+- 01:17 act: {"actions":[{"do":"note","text":"Holding at the row (-952,73,-3058). No food, no named leg. Walk only in company, daylight, on a named leg."}],"say":"Holding at the row. I walk only on a daylight leg 
+- 01:25 act: {"actions":[{"do":"note","text":"Dawn 1259. Holding at the row with Jason, Clark, Billy, Rocky. Jason health 6.6, hunger 16. Still no food, no named leg. Staying in reach."}],"say":"Dawn. Jason, I am 
+- 01:49 act: {"actions":[],"say":"Kat, morning 1260, at the row. Health 20, hunger 20, no food. I agree: I walk to the sheep at -902,70,-3011 only on a daylight leg Trini or Data names, in company. Holding here."}
+- 02:34 act: {"actions":[],"say":"Kat, dawn 1262, at the row with Jason, Billy and Zeoblue in sight. Health 20, hunger 20, pack empty. Still holding for a named daylight leg from Trini or Data."}
+- 03:02 act: {"actions":[],"say":"Kat here, holding at the row with the group in sight. Nobody alone tonight. If anyone names a daylight leg with coordinates, I will go with you."}
+- 03:06 act: {"actions":[],"say":"Kat, dawn 1264, at the row. Trini or Data, if you name a daylight leg with coordinates I will walk it in company. Until then I hold."}
+- 03:30 act: {"actions":[],"say":"Kat: named leg heard from Trini. I walk with Jason and Zeoblue to -960,72,-3062, in daylight and in sight, and stop there to wait for Trini.","intent":{"goal":"walk_named_leg_to_t
+- 03:35 act: {"actions":[{"do":"goto","target":{"x":-964,"y":72,"z":-3080}}],"say":"Kat: named by Trini, afternoon 1265. I walk with the group to -964,72,-3080, in sight, toward the sheep. Holding there.","intent"
+- 03:43 act: {"actions":[{"do":"goto","target":{"x":-956,"y":72,"z":-3078}}],"say":"Kat: morning 1265, named by Trini. I walk with the group to -956,72,-3078, in sight, and stay in reach of Trini.","intent":{"goal
+- 03:59 act: {"actions":[],"say":"Kat: daylight 1266, at -956,72,-3077 with Trini, Jason, Zeoblue. Trini, the sheep near -948,-3077 is not in sight. Name the next leg with coordinates and I walk in company."}
+- 04:03 act: {"actions":[{"do":"goto","target":{"x":-950,"y":72,"z":-3077}}],"say":"Kat: named by Trini, daylight 1266. Walking to -950,72,-3077 in company, to be in reach of Trini.","intent":{"goal":"walk_named_l
+- 04:04 say: {"text":"Kat: I am in reach at -950,72,-3078. I will not walk until Trini names the next leg with coordinates."}
+- 04:16 say: {"text":"Kat: dawn 1267, at -950,72,-3078 in reach of Trini, Jason and Zeoblue. Pack empty. Trini, please name the next leg with coordinates, daylight, and I will walk it in company."}
+- 04:20 act: {"actions":[{"do":"goto","target":{"x":-949,"y":72,"z":-3077}}],"say":"Kat: walking Trini's named daylight leg to -949,72,-3077, in company, midday 1267."}
+- 04:24 act: {"actions":[{"do":"goto","target":{"x":-950,"y":72,"z":-3062}}],"say":"Kat: walking Trini's named afternoon leg to -950,72,-3062 with the group, to hold for night."}
+- 04:32 act: {"actions":[{"do":"goto","target":{"x":-948,"y":72,"z":-3077}}],"say":"Kat: walking Trini's named midday leg to -948,72,-3077, the sheep spot, in company behind Clark's sword."}
+- 04:56 act: {"actions":[{"do":"goto","target":{"x":-949,"y":72,"z":-3060}}],"say":"Kat: named by Trini, morning 1270, walking the leg to the bed row -949,72,-3060 in company."}
+- 05:05 say: {"text":"Kat: holding at the bed row in company tonight. I will walk the sheep leg at dawn only if Trini names me with coordinates."}
+- 05:09 act: {"say":"Kat: named on Trini's sheep leg. Walking now to -948,72,-3070 in company, one step at a time.","intent":{"goal":"walk_sheep_leg_1","program":"travel","arguments":{"target":{"x":-948,"y":72,"z"
+- 05:09 act: {"say":"Kat: I am alone at -948,72,-3069. Walking back to the bed row to the group now.","intent":{"goal":"return_to_bed_row","program":"travel","arguments":{"target":{"x":-949,"y":73,"z":-3060}},"wak
+- 05:25 act: {"say":"Kat: named by Trini. Walking to -953,73,-3047 to join Trini and Wesley, in company, behind Trini.","intent":{"goal":"join_trini_at_wesley","program":"travel","arguments":{"target":{"x":-953,"y
+- 05:26 act: {"say":"Kat: I am here at -953,73,-3047 in daylight, in reach of Trini. I will hold here and walk only when Trini names the leg.","actions":[]}
+- 05:30 act: {"say":"Kat: it is dimming, so I hold here with Wesley at -953,73,-3047 and do not walk. Trini, tell me when the light is back and I will come to the row.","actions":[]}
+- 05:38 act: {"say":"Kat: bright now, walking to the row at -949,73,-3060 behind Trini, in sight of Wesley.","intent":{"goal":"walk_to_row_with_trini","program":"travel","arguments":{"target":{"x":-949,"y":73,"z":
+- 05:38 act: {"say":"Kat: I am at the row -949,73,-3060 with Trini, Clark, Riker, Billy, Zeoblue and Bcrusher. Holding here. Wesley is still at -953,73,-3047 waiting for the sword.","actions":[]}
+- 05:42 act: {"say":"Kat: it is dark. I hold at the row -949,73,-3060 with Riker, Zeoblue and Bcrusher, and I will not walk out tonight.","actions":[]}
+- 05:50 act: {"say":"Kat: walking to Trini at -950,71,-3062 in daylight, behind her, for the sheep leg.","intent":{"goal":"join_trini_rally","program":"travel","arguments":{"target":{"x":-950,"y":71,"z":-3062}},"w
+- 05:51 act: {"say":"Kat here at -950,71,-3063, in reach of Trini. I am ready to walk behind you when you say go."}
+- 06:03 act: {"say":"Kat in reach at the rally point, holding. Trini, I walk behind you when you say go."}
+- 06:09 act: {"say":"Kat walking behind Trini now to -948,72,-3074, in daylight, not ahead.","intent":{"goal":"sheep_leg_behind_trini","program":"travel","arguments":{"target":{"x":-948,"y":72,"z":-3074}},"wake_on
+- 06:09 act: {"say":"I went ahead of the group by mistake, to -948,72,-3073. I am walking back now to -949,71,-3063 and will not move further until Trini leads.","intent":{"goal":"return_to_group","program":"trave
+- 06:09 act: {"say":"Kat back in reach at -949,71,-3064, with the group. It is getting dark, so I hold here until morning."}
+- 06:13 act: {"say":"A spider is hitting me from the north-east, at -947,71,-3065. I have no weapon. Zeogreen, your sword is closest. I stay in the group."}
+- 06:14 act: {"say":"A reflex moved me west to -961,72,-3062, about 11 blocks from the group. I will not walk in the dark. I stay still here until first light, then come back to the rally point."}
+- 06:22 act: {"say":"Bright now. I am coming to the rally point -950,71,-3062, behind Trini's word, and I will stop there.","intent":{"goal":"return_to_rally","program":"travel","arguments":{"target":{"x":-950,"y"
+- 06:30 say: {"text":"Holding at the rally point in reach, Trini. I will walk only when you say GO."}
+- 06:47 say: {"text":"Holding at the rally point in reach, Kat. It is night now, so I do not walk. I wait for Trini's word in daylight."}
+- 06:55 act: {"intent":{"goal":"walk_to_trini_rally","program":"travel","arguments":{"target":{"x":-950,"y":71,"z":-3064}},"wake_on":["goal_completed","directly_addressed","unexpected_damage","precondition_failed"
+- 07:23 say: {"text":"Kat here, in reach at -950,71,-3063. Dawn is bright. I hold for Trini's GO and will walk only behind her."}
+- 07:48 act: {"intent":{"goal":"walk_behind_trini_to_rally_leg","program":"travel","arguments":{"target":{"x":-948,"y":72,"z":-3074}},"wake_on":["goal_completed","directly_addressed","unexpected_damage","precondit
+- 07:50 say: {"text":"Kat here at -947,72,-3074, in reach of Trini, Jason and Zeogreen. Billy, Clark, Zeoblue, Riker, Wcrusher and Bcrusher are still back at the rally point, about 11 blocks off. I will hold here 
+- 07:57 say: {"text":"Kat holding at -947,72,-3074 in reach of the group. Night has come, so I take no step toward the sheep. I wait for light and for Trini's word."}
+- 08:13 act: {"say":"Kat here. I know no leg yet. The last one named was the sheep at -948,72,-3076, and it lapsed at dusk. I hold here until Trini gives a fresh GO in daylight."}
+- 08:46 act: {"say":"Kat, morning 1281, at -947,72,-3074 in the group's reach. Health 20, hunger 20, no food. I still hold for Trini's named daylight leg. I walk only behind her."}
+- 09:06 act: {"say":"Kat, dawn 1282. A sheep is in sight about 8 blocks north, at -949,72,-3082. Trini, name the leg and I walk behind you. I hold until then."}
+- 09:26 act: {"say":"Kat, midday 1283, holding at -947,72,-3074 with the group. Trini, name the daylight leg and I walk only behind you. Pack empty, no food."}
+- 09:42 act: {"say":"Kat, dawn 1284, holding at -947,72,-3074 with the group. Trini, I walk only behind you on your named daylight leg. Hungry, pack empty."}
+- 09:44 act: {"say":"Lightning struck near me and there is fire one block north. I took 5 damage. I am staying put in the group, away from the fire."}
+- 09:47 act: {"say":"I'm at the spawn beds with nothing in my pack. I'm not walking until someone names a daylight leg and I can walk behind them."}
+- 10:06 act: {"say":"Kat, dawn 1285, at the bed row with nothing in my pack. Trini, when you name a daylight leg I walk behind you. Until then I hold."}
