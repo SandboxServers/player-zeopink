@@ -113,3 +113,4 @@
 - Waking 98: tried to check status and wait through the worker errand; the worker has no game tools in this session, so I could not see or act. Took no move. Holding at the bed row. Next: when the game tools return, status, then hold for a named daylight leg.
 - Waking 100: tried status through the worker; the worker has no game tools this session (spawn refused). I still cannot see or act. Took no move. Last known: at the bed row, pack empty, no food, holding for a named daylight leg.
 - Waking 99: my session has no game tools (no status, wait or act), so I cannot see or act. Took no move. Last known: at the bed row, pack empty, no food, holding for a named daylight leg from Trini.
+- Waking 101: no game tools again (no status, wait or act in this session). Took no move. Still at the bed row, pack empty, no food, holding for a named daylight leg from Trini.
