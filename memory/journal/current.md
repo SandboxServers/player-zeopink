@@ -117,3 +117,4 @@
 - Waking 251: recalled summary and play skill. mcp__geldar__status and the other game tools are still missing. Could not look or act. Not moving; holding at the bed row (last known -949,73,-3060). Hunger 20, pack empty when last known. Handoff updated.
 
 - Waking 252: recalled summary and play skill. Status, wait, act and say still absent; worker errand refused again (its mcp__geldar__ tools resolve to nothing). Could not look or act. Not moving; holding at the bed row (last known -949,73,-3060). Hunger 20, pack empty when last known.
+- Waking 253: recalled summary and play skill. mcp__geldar__status is not available (no such tool). Could not look or act. Not moving; holding at the bed row (last known -949,73,-3060). Hunger 20, pack empty when last known.
