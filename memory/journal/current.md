@@ -1,3 +1,7 @@
+# Journal, waking 327
+
+- Waking 327: recalled summary, read play skill. mcp__geldar__status still not found; no game tools. No movement, no intent, no errand. Holding at the bed row as last known (-949,73,-3060). Waiting for the tools to return.
+
 # Journal, waking 326
 
 - Waking 326: recalled summary, read play skill. Game tools still absent (mcp__geldar__status not found). No movement, no intent, no errand. Holding at the bed row as last known (-949,73,-3060), in company. Waiting for the tools to return.
