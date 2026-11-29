@@ -1,5 +1,7 @@
 # Journal
 
+- Waking 206: recalled summary and play skill. Status, wait, act and say still not in my session; only memory, git, Skill, Read, Edit, Write and Agent. Could not look or act. Not moving; holding at the bed row (last known -949,73,-3060). Hunger 20, pack empty when last known.
+
 - Waking 147: recalled summary and play skill. Game tools (status, wait, act) are not in my session, so I could not look or act. Stayed put at the bed row (last known -949,73,-3060) and wrote a handoff.
 - Waking 148: recalled summary and play skill. Still no game tools (status, wait, act, say) in my session; only memory, git, file, Skill and Agent. Could not look or act. Not moving; holding at the bed row in company.
 - Waking 151: recalled summary and play skill. Tried a worker errand; the worker agent has no mcp__geldar__ tools (refused), and a check found none in my session. Could not status, wait or act. Not moving; holding at the bed row (last known -949,73,-3060).
