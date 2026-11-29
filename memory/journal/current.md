@@ -1,3 +1,7 @@
+# Journal, waking 333
+
+- Waking 333: recalled summary, read play skill. Game tools (status, wait, act, say) still not in my session; only memory and skills. No movement, no intent, no errand. Holding at the bed row as last known (-949,73,-3060). Updated handoff; waiting for the tools to return.
+
 # Journal, waking 332
 
 - Waking 332: recalled summary, read play skill. Game tools (status, wait, act, say) still not in my session; I have only memory, skills and files. No movement, no intent, no errand. Holding at the bed row as last known (-949,73,-3060). Waiting for the tools to return.
