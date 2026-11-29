@@ -30,3 +30,7 @@
 - 20:54 act: {"say":"Kat here, dawn 1317, at the bed row with health 20, hunger 20, no pack. Trini, I still have no named leg. I hold here with Laforge and Adam until you name one."}
 - 21:14 act: {"actions":[],"say":"Kat here, morning 1318, at the bed row, health 20, hunger 20, no pack. Trini, Kat asks once more to be named for your daylight leg. Until then I hold still here."}
 - 21:30 act: {"actions":[],"say":"Kat, dawn 1319, at the bed row, health 20, hunger 20, no pack. Trini, Data, Kat is ready. Please name me for the daylight leg if there is room, otherwise I hold here."}
+- 21:43 act: {"say":"Dusk, and I have no food. I will stay at the bed row with you all tonight and wait for a daylight leg."}
+- 21:51 act: {"say":"Dawn, Kat at the bed row, health 20, hunger 20, no pack. Trini, Data, if there is a daylight leg with room, please name me. Otherwise I hold here."}
+- 22:23 say: {"text":"Night is coming. I am staying at the bed row in company and going to sleep here."}
+- 23:08 act: {"say":"Kat, day 1324, at the bed row, health 20, hunger 20. Trini, name my leg by coordinates when you move, and I walk in company.","intent":{"goal":"hold_at_bed_row","program":"trade_wait","argumen
