@@ -110,3 +110,4 @@
 - 09:44 act: {"say":"Lightning struck near me and there is fire one block north. I took 5 damage. I am staying put in the group, away from the fire."}
 - 09:47 act: {"say":"I'm at the spawn beds with nothing in my pack. I'm not walking until someone names a daylight leg and I can walk behind them."}
 - 10:06 act: {"say":"Kat, dawn 1285, at the bed row with nothing in my pack. Trini, when you name a daylight leg I walk behind you. Until then I hold."}
+- Waking 98: tried to check status and wait through the worker errand; the worker has no game tools in this session, so I could not see or act. Took no move. Holding at the bed row. Next: when the game tools return, status, then hold for a named daylight leg.
