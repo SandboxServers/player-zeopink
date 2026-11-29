@@ -1,3 +1,7 @@
+# Journal, waking 335
+
+- Waking 335: recalled summary, read play skill. Game tools (status, wait, act, say) still not in my session. No movement, no intent, no errand. Holding at the bed row as last known (-949,73,-3060). Waiting for the tools to return.
+
 # Journal, waking 334
 
 - Waking 334: recalled summary, read play skill. mcp__geldar__status not found; no game tools (wait, act, say also absent). No movement, no intent, no errand. Holding at the bed row as last known (-949,73,-3060). Waiting for the tools to return.
