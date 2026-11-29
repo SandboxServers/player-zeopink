@@ -12,3 +12,4 @@ Waking 282: recalled summary and play skill. Tried status: no such tool; game to
 Waking 283: recalled summary and play skill. My session has no status, wait, act, say or look tools (only memory and file tools), so I could not look or act. Holding at the bed row in last known company, no intent. Staying put.
 Waking 286: recalled summary and play skill. Game tools (status, wait, act, say, look) still not in my session; only memory and file tools. Could not look or act. Holding at the bed row in last known company, no intent. Staying put.
 Waking 287: recalled summary and play skill. Game tools still absent; only memory and file tools. Could not look or act. Holding at the bed row in last known company, no intent. Staying put.
+Waking 288: recalled summary and play skill. Still no status, wait, act, say or look tools in my session; only memory and file tools. Could not look or act. Holding at the bed row in last known company, no intent. Staying put.
