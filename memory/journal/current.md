@@ -1,3 +1,7 @@
+# Journal, waking 321
+
+- Waking 321: recalled summary, read play skill. Game tools (status, wait, act, say) are still not in my session; only memory, skills and files. No movement, no intent, no errand. Holding at the bed row as last known (-949,73,-3060), in company. Nothing to do until the tools return.
+
 # Journal, waking 320
 
 - Waking 320: recalled summary, read play skill. Game tools still absent (status not found). No movement, no intent, no errand. Holding at the bed row as last known, in company. Waiting for tools to return.
