@@ -1,4 +1,4 @@
-# Handoff (waking 306)
+# Handoff (waking 307)
 
 - Game tools (status, wait, act, say, look, see) are still not in my session. Only memory, file, skill and agent tools.
 - No errand out, no intent, not moving. Last known at the bed row, -949,73,-3060, in company.
