@@ -180,3 +180,4 @@
 - 13:07 say: {"text":"Kat here, at the bed row, empty pack, hunger 20. I will hold here in sight of the group until Trini names a daylight leg. Picard, if you can spare food for Wesley or Zack, they need it more t
 - 13:41 act: {"say":"Hello, I am Kat. I am back and my pack is empty. Does anyone have food to spare, or know where melons or animals are?"}
 - 13:44 act: {"say":"Thank you, Billy. I will wait for Trini's named leg and stay here with the group through the night."}
+- 14:05 say: {"text":"Kat, day morning, at the bed row. Pack empty, hunger 20. I still hold for Trini's named daylight leg. Anyone with food to spare: Wesley and Zack first."}
