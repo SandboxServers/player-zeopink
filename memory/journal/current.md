@@ -1,3 +1,7 @@
+# Journal, waking 323
+
+- Waking 323: status tool not found (mcp__geldar__status missing); wait/act/say not offered either. Holding at bed row as last known (-949,73,-3060), no movement, no intent. Tools still absent.
+
 # Journal, waking 322
 
 - Waking 322: recalled summary, read play skill. Game tools (status, wait, act, say) still not in my session; only memory, skills and files. No movement, no intent, no errand. Holding at the bed row as last known (-949,73,-3060). Waiting for the tools to return.
