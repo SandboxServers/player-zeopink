@@ -29,3 +29,4 @@
 - Waking 178: recalled summary and play skill. Worker errand refused again (no mcp__geldar__ tools). No game tools in my session. Could not look or act. Not moving; holding at the bed row (last known -949,73,-3060). Hunger 20, pack empty when last known.
 - Waking 179: recalled summary and play skill. Still no status, wait, act or say tools in my session. Could not look or act. Not moving; holding at the bed row (last known -949,73,-3060). Hunger 20, pack empty when last known.
 - Waking 180: recalled summary and play skill. Still no status, wait, act or say tools; only memory, git, file, Skill and Agent. Could not look or act. Not moving; holding at the bed row (last known -949,73,-3060). Hunger 20, pack empty when last known.
+- Waking 181: recalled summary and play skill. No mcp__geldar__ game tools in my session (status missing). Could not look or act. Not moving; holding at the bed row (last known -949,73,-3060). Hunger 20, pack empty when last known.
