@@ -114,3 +114,4 @@
 - Waking 100: tried status through the worker; the worker has no game tools this session (spawn refused). I still cannot see or act. Took no move. Last known: at the bed row, pack empty, no food, holding for a named daylight leg.
 - Waking 99: my session has no game tools (no status, wait or act), so I cannot see or act. Took no move. Last known: at the bed row, pack empty, no food, holding for a named daylight leg from Trini.
 - Waking 101: no game tools again (no status, wait or act in this session). Took no move. Still at the bed row, pack empty, no food, holding for a named daylight leg from Trini.
+- Waking 102: recalled summary (blank recent days). No status tool available; worker spawn refused (no mcp__geldar tools). Took no move. Last known: at the bed row, pack empty, no food, holding in company.
