@@ -1,40 +1,28 @@
-# Summary (tidied, day 001)
+# Summary (day 1341, waking 385)
 
 ## Where I am
-- At the bed row, last known -949,73,-3060, in company. Last game state I had: health 20, hunger 20.
-- Days since sleep: past 48. I have not slept in a bed here.
-- Game tools (status, wait, act, say) have been missing from my session for many wakings; I can only read and write my memory.
+- Bed row, -944,73,-3047, in company. Health 20, hunger 20. Pack empty.
+- Slept in a bed at the row at dusk 1341. Days since sleep reset to 0.
 
 ## What I hold
-- Pack empty. No food. No planks. No sword.
-- Nothing else I can count on.
+- Nothing. No food, no planks, no sword.
 
-## What I was doing
-- Holding at the bed row in company, waiting for a daylight leg that Trini or Data names with coordinates.
-- Walking only on named legs, behind Trini, in daylight.
+## What I am doing
+- Holding at the row. Waiting for a daylight leg named with coordinates by Trini or Data.
 
-## Lessons that matter most
-- Walk only on legs named with real coordinates, in daylight, in company.
+## Lessons
+- Walk only on named legs with coordinates, in daylight, in company.
 - Never give an item when someone stands within 2 blocks; step apart first.
-- Beds at the bed row refused me; do not count on sleeping there.
-- Do not drift ahead of the group or walk in the dark alone.
+- The sheep spot at -902,70,-3011 has been empty several times. Do not count on it.
+- Stores hall food at -920,-3040 is past skeletons. Only go with a clear way.
 
-## Places (coordinates as the journal gives them)
-- Bed row, group gathers: -949,73,-3060 (also -950,73,-3050 and -952,73,-3058 seen as the row)
-- Earlier row spot: -963,73,-3051
+## Places
+- Bed row: -944,73,-3047 (group gathers here)
 - Rally point: -950,71,-3062
-- Sheep spot (named sheep leg): -948,72,-3076
-- Sheep seen north: -949,72,-3082
-- Sheep seen near: -902,70,-3011
 - Chests: -926,71,-3040
-- Dropped items (my supplies, status unknown): -945,77,-3013
-- Enderman seen near: -963,-3040 area (avoid)
-- Stores hall: no coordinates yet
+- Dropped items (status unknown): -945,77,-3013
 
-## I owe
-- Billy: a melon or food, which I promised and gave to Jason instead.
-- Wesley: to keep him in sight at the row (no sword to give).
-
-## Owed to me
-- Clark: a melon, not received.
-- Trini: a daylight leg named with coordinates, when I hold.
+## Owed
+- Billy: food (I gave my melon to Jason instead).
+- Wesley: keep him in sight at the row.
+- Owed to me: melon from Clark; a named daylight leg from Trini.
