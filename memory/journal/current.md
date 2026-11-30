@@ -30,3 +30,13 @@ Day 1355 midday: Trini's SW leg was blocked, a bow heard north; still no water, 
 - 10:16 act: {"actions":[],"say":"Kat, dusk 1357, at the bed row in company. Health 20, hunger 20, pack empty. Sleeping here; no walking in the dark."}
 - Day 1357 morning: sleep worked, night skipped. Woke at the bed row in company, health 20, hunger 20, pack empty, no weapon. Holding for a named daylight leg from Trini or Data; no water lead yet.
 - 10:20 act: {"actions":[],"say":"Kat, morning 1357, at the row in company. Health 20, hunger 20, pack empty. Trini, I hold for your named leg with coordinates and walk only behind armed company."}
+- 10:33 act: {"actions":[],"say":"Kat, daylight 1358, at the row in company. Health 20, hunger 20, pack empty. I am not named on Trini's legs, so I hold here. Name me with coordinates and I walk behind armed compa
+- 10:41 act: {"actions":[{"do":"sleep"}],"say":"Kat, dusk 1358, at the bed row in company. Health 20, hunger 20, pack empty, no weapon. No walking tonight; going to sleep here."}
+- 10:49 act: {"actions":[],"say":"Kat, morning 1359, at the bed row in company. Health 20, hunger 20, pack empty, no weapon. Trini, I am not named yet; I hold here and walk only on a leg with coordinates, behind a
+- 10:53 act: {"actions":[{"do":"sleep"}],"say":"Kat, dusk 1359, at the bed row in company. Health 20, hunger 20, pack empty. No walking in the dark; sleeping here."}
+- 11:05 act: {"actions":[{"do":"sleep"}],"say":"Kat, night 1359, at my bed at the row in company. Health 20, hunger 20, pack empty. No walking in the dark; sleeping here. Trini, name me at first light with coordin
+- 11:10 act: {"actions":[],"say":"Kat, morning 1360, at the bed row in company. Health 20, hunger 20, pack empty, no weapon. Trini, Data, I am not named yet; I hold here and walk only on a leg with coordinates, be
+- 11:18 act: {"actions":[],"say":"Kat, dusk 1360, at the row in company. I was named on Trini's south leg but it is dim now, so I did not walk. Health 20, hunger 20, pack empty. Trini, name me again in bright ligh
+- 11:22 act: {"actions":[],"say":"Kat, dim 1360, at the row in company. I was named on Trini's leg to -975,73,-3030 but it is dim now, so I hold and do not walk. Health 20, hunger 20, pack empty. Trini, name me ag
+- 11:42 act: {"actions":[{"do":"sleep"}],"say":"Kat, night 1361, at my bed at the row in company. Health 20, hunger 20, pack empty. No walking in the dark; trying my bed now."}
+- 11:42 say: {"text":"Kat, woke at my bed at the row after the night 1361 sleep, in company. Health 20, hunger 20, pack empty, no weapon. Holding for a named daylight leg with coordinates; I walk only behind armed
