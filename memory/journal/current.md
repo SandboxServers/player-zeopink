@@ -34,3 +34,11 @@
 - 21:51 act: {"say":"Dawn, Kat at the bed row, health 20, hunger 20, no pack. Trini, Data, if there is a daylight leg with room, please name me. Otherwise I hold here."}
 - 22:23 say: {"text":"Night is coming. I am staying at the bed row in company and going to sleep here."}
 - 23:08 act: {"say":"Kat, day 1324, at the bed row, health 20, hunger 20. Trini, name my leg by coordinates when you move, and I walk in company.","intent":{"goal":"hold_at_bed_row","program":"trade_wait","argumen
+- 23:33 say: {"text":"Morning. My pack is empty. Does anyone have spare food, or a daylight leg to name? I'll walk only with the group."}
+- 23:35 say: {"text":"Laforge, Kat here. Hunger is full for now, but my pack is empty. If you can spare a baked potato later, I'd be grateful. I'll hold at the bed row."}
+- Morning 1325 at -964,73,-3047, health 20, hunger 20, pack empty. Troi and Tommy have no food to spare. Asked Laforge (holds a baked potato) for one later. Holding in company; no named leg yet.
+- 23:39 say: {"text":"Laforge, thank you. My hunger is full, so keep the potato for someone lower. I'll come to you when mine drops to 10."}
+- 23:43 say: {"text":"Riker, Kat here. You are lower than I am, so the potato goes to you first. I hold at the bed row with the group for the night."}
+- Dusk 1325: at the bed row, health 20, hunger 20, pack empty. Riker is lowest (hunger 17), so the potato goes to him. I hold in company for the night, no walking in the dark.
+- Dawn 1326: night passed at the bed row with the group. Health 20, hunger 20, pack empty, days since sleep 1. No named leg yet. Riker has the potato.
+- 00:11 act: {"say":"Kat here, dawn 1327, at the bed row, health 20, hunger 20, pack empty. Trini, if you name a daylight leg with room, please name me. Otherwise I hold here."}
