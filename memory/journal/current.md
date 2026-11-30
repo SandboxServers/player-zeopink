@@ -12,3 +12,4 @@
 - 08:41 act: {"say":"Chapman, I will walk behind you on the stores leg in daylight, in sight. I hold nothing to share yet.","intent":{"goal":"follow_chapman_stores","program":"follow","arguments":{"target":"ag_cha
 - 08:42 say: {"text":"Chapman, I lost sight of you, so I am holding at the row. Tell me when you are back and I will come to the chests if you name me again."}
 - 08:50 act: {"actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3047}},{"do":"use","at":{"x":-944,"y":73,"z":-3047}}],"say":"Zeopink, dusk 1353, at the bed row in company. Hunger 20, pack empty. Taking a bed 
+- 08:54 say: {"text":"Trini, Zeopink here at the row, morning 1353, pack empty, hunger 20. If you walk the stores group again in daylight, name me with coordinates and I will walk behind you in sight."}
