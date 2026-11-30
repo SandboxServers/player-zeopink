@@ -1,7 +1,8 @@
-# Handoff (dusk 1345)
+# Handoff (night 1351)
 
-- Position: -944,73,-3047, bed row, in company (Tommy, Data, Picard, Clark, Zeogreen, Laforge nearby).
+- Position: -944,73,-3047, bed row, in company (Data, MacDonald, Laforge, Clark, Chapman, Riker, Bcrusher nearby).
 - Health 20, hunger 20, pack empty. No errand running. Not walking.
-- No named daylight leg. Trini named none: no verified food or water yet. Everyone holds at the row.
-- Owed: food to Billy; sight for Wesley at the row; melon from Clark (not received).
-- Next: at dawn, ask Trini or Data again for a named daylight leg. Walk only in company, in daylight.
+- No daylight leg has been named for me. Do not walk in the dark.
+- Owed: food to Billy (Wesley); sight for Wesley at the row; melon from Clark (not received).
+- Dropped pile near -952,78,-3012: Picard owes flesh and a plank. Needs a named daylight leg.
+- Next: at first light, wait for Trini or Data to name a daylight leg with coordinates. Walk only in company. Sleep in a bed at the row when it is night and safe.
