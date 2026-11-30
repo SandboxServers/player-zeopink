@@ -7,3 +7,5 @@
 - Night 1329: still at the bed row, health 20, hunger 20, no leg named for me. Trini's bread goes to Lewis first. Holding in company.
 - 00:34 act: {"actions":[{"do":"note","text":"Day 1329 morning, bed row -964,73,-3047. Health 20, hunger 20, no food. Holding for Trini's named leg to stores chests -921,71,-3041; walk in reach of the group."}],"s
 - 00:38 act: {"actions":[],"say":"Trini, Kat still at the bed row, -964,73,-3047, no food, pack empty, health 20. Name me for the next leg and I'll walk behind you in reach."}
+- 01:11 act: {"actions":[{"do":"use","at":{"x":-964,"y":73,"z":-3047}}],"say":"It is night and I am at the bed row with my friends near. I will rest in a bed here."}
+- 01:11 act: {"actions":[{"do":"sleep"}]}
