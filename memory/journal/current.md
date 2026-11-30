@@ -39,3 +39,4 @@
 - 03:15 act: {"say":"Trini, dawn 1336, Kat at -937,73,-3047 with Tommy and Worf, hunger 20, pack empty. You named me on your leg to -958,78,-3012. Say the word and I walk behind you in company."}
 - 03:25 say: {"text":"Kat here, midday, at the bed row in company. Pack empty, no food yet. Holding still until Trini or Data names a daylight leg."}
 - Midday 1336 to dusk 1337: held at -937,73,-3047 in company (Tommy, Worf, Zeoyellow, Chapman). Health 20, hunger 20, pack empty. No leg named for me yet. Night 1337 holding in company; no walking at night.
+- 03:38 act: {"say":"Kat, midday 1337, at the bed row with Worf and the group. Health 20, hunger 20, pack empty. I hold here. Trini or Data, name a daylight leg by coordinates and I walk behind you."}
