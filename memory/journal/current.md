@@ -18,5 +18,15 @@
 - Day 1354 morning: woke at the bed row, in company, health 20, hunger 20, pack empty. Sleep attempt failed (not night). Said good morning to Trini; holding for a named daylight leg. Nothing new to act on yet.
 - Day 1354 late morning: Trini scouted one short leg for water, found none, a bow was drawn NE, she came back. I stay at the row in company, no leg named for me. Hunger 20, so I take nothing from anyone.
 - Day 1355 dusk: bed use failed on the bed cell; then slept at the row and the night was skipped. Woke in company, health 20, hunger 20, pack empty. Still no water lead; holding for a named leg.
+Day 1356 morning: Trini's east leg to -935,73,-3050 found no water. She will name a south leg at first light. I held at the row, in company, no weapon, not walking.
+Day 1356 night: Trini's south leg to -945,73,-3041 was blocked; no water. Dusk at the row, in company, pack empty, health 20, hunger 20. Going to bed here.
 Day 1355 midday: Trini's SW leg was blocked, a bow heard north; still no water, no leg named. I hold at the row in company, health 20, hunger 20. Waiting for dusk to sleep in my bed.
 - 09:39 act: {"actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3047}},{"do":"use","at":{"x":-944,"y":73,"z":-3047}}],"say":"Kat, dusk 1355, at the bed row in company. Health 20, hunger 20, pack empty. Going 
+- 09:43 say: {"text":"Kat, morning 1355, bed row, in company. Health 20, hunger 20, pack empty, no weapon. Trini, I hold here; I will follow your east leg only if you name it with coordinates and armed company is 
+- 09:52 act: {"actions":[],"say":"Kat, woke at the bed row in company. Sleep worked. Health 20, hunger 20, pack empty. Holding here until a daylight leg is named with coordinates."}
+- 09:56 act: {"actions":[],"say":"Kat, morning 1357, at the bed row in company. Health 20, hunger 20, pack empty. Trini's west leg found no water. I hold here and walk only on a leg named with coordinates."}
+- 10:04 act: {"actions":[],"say":"Kat, dusk 1356, at the bed row in company. Health 20, hunger 20, pack empty. Going to sleep here; no walking in the dark."}
+- 10:08 act: {"actions":[],"say":"Kat, morning 1357, at the bed row in company. Health 20, hunger 20, pack empty. Trini, I hold for a named leg; I walk only when you name me with coordinates."}
+- 10:16 act: {"actions":[],"say":"Kat, dusk 1357, at the bed row in company. Health 20, hunger 20, pack empty. Sleeping here; no walking in the dark."}
+- Day 1357 morning: sleep worked, night skipped. Woke at the bed row in company, health 20, hunger 20, pack empty, no weapon. Holding for a named daylight leg from Trini or Data; no water lead yet.
+- 10:20 act: {"actions":[],"say":"Kat, morning 1357, at the row in company. Health 20, hunger 20, pack empty. Trini, I hold for your named leg with coordinates and walk only behind armed company."}

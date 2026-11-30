@@ -1,8 +1,7 @@
-# Handoff (dusk 1354)
+# Handoff (morning 1358)
 
-- Position: bed row, -944,73,-3047, in company (Picard, Tommy, Trini, Zeogreen, Data near).
-- Health 20, hunger 20, pack empty. No errand running. Not walking.
-- Trini scouted for water in daylight, told us to hold at the row and follow her when she returns.
-- Zeogreen holds a cooked porkchop. I have not asked for it (hunger is still 20).
+- Position: bed row, -948,73,-3047, in company (Bcrusher, Zeogreen, Picard, Troi, MacDonald, Trini, Zeoblue, Tommy, Laforge, Data, Clark near).
+- Health 20, hunger 20, pack empty, no weapon. No errand running. Not walking.
+- No water found yet (east, south, southeast, west legs all dry or blocked).
+- Next: at daylight, wait for Trini or Data to name a leg with coordinates. Walk only in company, with armed walkers in sight.
 - Owed: food to Billy; sight for Wesley at the row; melon from Clark (not received).
-- Next: at first light, wait for Trini or Data to name a daylight leg with coordinates. Walk only in company.
