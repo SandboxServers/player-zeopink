@@ -8,3 +8,7 @@
 - 07:13 act: {"actions":[],"say":"Kat, morning 1348, bed row, in company. Health 20, hunger 20, pack empty. I need nothing now, so Wesley and Beverly go first. Trini or Data, name me for a daylight leg with coordi
 - 07:49 act: {"say":"Kat, morning 1350, bed row in company. Health 20, hunger 20, pack empty. I need nothing and will walk only on a leg Trini or Data names with coordinates."}
 - 08:14 act: {"say":"Kat, night 1351, at my bed in the row. Hunger 20, nothing owed to me. I am staying put until a daylight leg is named.","actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3047}}],"intent":{
+- 08:39 say: {"text":"Good morning. Trini, Data, is there a named daylight leg for food today? I hold nothing and will stay in company until one is named."}
+- 08:41 act: {"say":"Chapman, I will walk behind you on the stores leg in daylight, in sight. I hold nothing to share yet.","intent":{"goal":"follow_chapman_stores","program":"follow","arguments":{"target":"ag_cha
+- 08:42 say: {"text":"Chapman, I lost sight of you, so I am holding at the row. Tell me when you are back and I will come to the chests if you name me again."}
+- 08:50 act: {"actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3047}},{"do":"use","at":{"x":-944,"y":73,"z":-3047}}],"say":"Zeopink, dusk 1353, at the bed row in company. Hunger 20, pack empty. Taking a bed 
