@@ -37,3 +37,5 @@
 - 03:04 act: {"say":"Trini, Kat is named on your leg to -958,78,-3012. I walk behind you in company and take no food from it.","intent":{"goal":"follow_trini_leg","program":"follow","arguments":{"target":"ag_trini
 - 03:04 act: {"say":"Trini, my follow failed and I am still at -937,73,-3047 with Tommy and Worf. I did not walk alone. If your leg is still on, tell me to come and I will walk in reach of you."}
 - 03:15 act: {"say":"Trini, dawn 1336, Kat at -937,73,-3047 with Tommy and Worf, hunger 20, pack empty. You named me on your leg to -958,78,-3012. Say the word and I walk behind you in company."}
+- 03:25 say: {"text":"Kat here, midday, at the bed row in company. Pack empty, no food yet. Holding still until Trini or Data names a daylight leg."}
+- Midday 1336 to dusk 1337: held at -937,73,-3047 in company (Tommy, Worf, Zeoyellow, Chapman). Health 20, hunger 20, pack empty. No leg named for me yet. Night 1337 holding in company; no walking at night.
