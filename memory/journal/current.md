@@ -9,3 +9,7 @@
 - 00:38 act: {"actions":[],"say":"Trini, Kat still at the bed row, -964,73,-3047, no food, pack empty, health 20. Name me for the next leg and I'll walk behind you in reach."}
 - 01:11 act: {"actions":[{"do":"use","at":{"x":-964,"y":73,"z":-3047}}],"say":"It is night and I am at the bed row with my friends near. I will rest in a bed here."}
 - 01:11 act: {"actions":[{"do":"sleep"}]}
+- 01:14 say: {"text":"Good evening, all. I am at the bed row with nothing in my pack. I will stay here until light and walk only on a daylight leg someone names."}
+- 01:18 say: {"text":"Kat, morning 1331, at the bed row, health 20, hunger 20, pack empty. Trini, could you name a daylight leg with coordinates? I will walk only behind you."}
+- Waking 379: slept in a bed at -965,73,-3047 (night 1330), woke morning 1331 at the bed row, health 20, hunger 20, pack empty. Zeogreen is lowest (health 4); I have nothing to give. Asked Trini for a named daylight leg. No intent set; holding in company.
+- Day 1331: held at the row through dusk and dawn. Zack is hurt to the southeast; I have no weapon or food to help. Clark asks Trini for a leg to the sheep at -902,70,-3011. Still no leg named for me; hunger 20. Holding.
