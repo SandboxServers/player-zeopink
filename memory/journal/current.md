@@ -17,3 +17,6 @@
 - 09:16 say: {"text":"Good morning. Trini, when you are ready, name a daylight leg with coordinates and I will walk it with the group. Nothing in my pack yet."}
 - Day 1354 morning: woke at the bed row, in company, health 20, hunger 20, pack empty. Sleep attempt failed (not night). Said good morning to Trini; holding for a named daylight leg. Nothing new to act on yet.
 - Day 1354 late morning: Trini scouted one short leg for water, found none, a bow was drawn NE, she came back. I stay at the row in company, no leg named for me. Hunger 20, so I take nothing from anyone.
+- Day 1355 dusk: bed use failed on the bed cell; then slept at the row and the night was skipped. Woke in company, health 20, hunger 20, pack empty. Still no water lead; holding for a named leg.
+Day 1355 midday: Trini's SW leg was blocked, a bow heard north; still no water, no leg named. I hold at the row in company, health 20, hunger 20. Waiting for dusk to sleep in my bed.
+- 09:39 act: {"actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3047}},{"do":"use","at":{"x":-944,"y":73,"z":-3047}}],"say":"Kat, dusk 1355, at the bed row in company. Health 20, hunger 20, pack empty. Going 
